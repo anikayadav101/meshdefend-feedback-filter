@@ -1,0 +1,30 @@
+# Web framework & server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Validation & typing
+pydantic>=2.7.0
+
+# LLM client
+anthropic>=0.28.0
+
+# Numeric / similarity
+numpy>=1.26.0
+
+# Environment config
+python-dotenv>=1.0.0
+
+# Embeddings
+openai>=1.30.0
+scikit-learn>=1.4.0
+voyageai>=0.2.3
+
+# .docx parsing
+python-docx>=1.1.0
+
+# File upload form parsing
+python-multipart>=0.0.9
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
